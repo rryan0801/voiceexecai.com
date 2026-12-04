@@ -44,6 +44,7 @@ import EmailTemplateStudio from '@/pages/EmailTemplateStudio';
 import DealCollaborationRooms from '@/pages/DealCollaborationRooms';
 import Privacy from '@/pages/Privacy';
 import Terms from '@/pages/Terms';
+import Refunds from '@/pages/Refunds';
 import Security from '@/pages/Security';
 import Contact from '@/pages/Contact';
 import Pricing from '@/pages/Pricing';
@@ -57,7 +58,7 @@ import AdminOnly from '@/components/AdminOnly';
 import AskRichy from '@/components/AskRichy';
 import RequirePlan from '@/components/RequirePlan';
 
-const PUBLIC_PATHS = ['/', '/pricing', '/contact', '/privacy', '/terms', '/security', '/mobile-app', '/checkout-success'];
+const PUBLIC_PATHS = ['/', '/pricing', '/contact', '/privacy', '/terms', '/refunds', '/security', '/mobile-app', '/checkout-success'];
 
 // Known routes that require authentication. Unknown paths are intentionally NOT
 // listed here so they fall through to the catch-all 404 page rather than silently
@@ -141,6 +142,7 @@ const AuthenticatedApp = () => {
       <Route path="/deal-rooms" element={<AdminOnly><DealCollaborationRooms /></AdminOnly>} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="/terms" element={<Terms />} />
+      <Route path="/refunds" element={<Refunds />} />
       <Route path="/security" element={<Security />} />
       <Route path="/contact" element={<Contact />} />
       <Route path="/pricing" element={<Pricing />} />

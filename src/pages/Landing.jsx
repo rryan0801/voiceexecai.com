@@ -162,6 +162,7 @@ export default function Landing() {
                 <Link to="/contact" className="block hover:text-white">Contact</Link>
                 <Link to="/privacy" className="block hover:text-white">Privacy</Link>
                 <Link to="/terms" className="block hover:text-white">Terms</Link>
+                <Link to="/refunds" className="block hover:text-white">Refunds</Link>
                 <Link to="/security" className="block hover:text-white">Security</Link>
               </div>
             </div>
