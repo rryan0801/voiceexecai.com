@@ -4,6 +4,7 @@ import InteractiveDemo from '@/components/InteractiveDemo';
 import ActNowDealBox from '@/components/ActNowDealBox';
 import PricingCards from '@/components/PricingCards';
 import TipBox from '@/components/TipBox';
+import VideoSection from '@/components/VideoSection';
 import MadeByRichyRyan from '@/components/MadeByRichyRyan';
 import { BUSINESS_LINE, SUPPORT_EMAIL, PLANS } from '@/lib/plans';
 import { ArrowRight, Menu, X, Mic, Mail, Calendar, ListTodo, FileText, Info } from 'lucide-react';
@@ -125,7 +126,9 @@ export default function Landing() {
         </div>
       </section>
 
-      <section id="pricing" className="py-24 px-6 bg-white">
+      <VideoSection />
+
+      <section id="pricing" className="py-24 px-6 bg-white border-t border-slate-100">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-10">
             <h2 className="text-4xl font-bold mb-4">Simple pricing</h2>
