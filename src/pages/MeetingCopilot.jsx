@@ -26,7 +26,7 @@ export default function MeetingCopilot() {
       const res = await base44.functions.invoke('prepMeetingIntel', {
         prospect_id: prospectId,
         prospect_name: prospectName
-      });
+      }).then((r) => (r && typeof r === 'object' && 'headers' in r && 'status' in r ? r.data : r));
       setIntel(res.intel);
       setSelectedProspect({ id: prospectId, name: prospectName });
     } finally {
