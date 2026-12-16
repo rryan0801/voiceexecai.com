@@ -80,6 +80,9 @@ export default function Landing() {
           <p className="text-base text-slate-700 max-w-2xl mx-auto -mt-6 mb-3">
             For B2B sales reps who are tired of typing follow-ups after every call. Everything it writes is an AI draft that you check and send yourself.
           </p>
+          <p className="text-lg font-semibold text-slate-900 max-w-2xl mx-auto mb-3">
+            Made for people 40 and over who didn't grow up with computers: just say what you need, less typing and clicking.
+          </p>
           <p className="text-lg font-semibold text-slate-900 mb-10">Pro: ${PLANS[0].price}/month · cancel anytime</p>
           <div className="max-w-2xl mx-auto mb-10 grid sm:grid-cols-2 gap-3 text-left">
             {EXAMPLES.map((t) => (
